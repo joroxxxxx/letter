@@ -5,7 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Send a message to your crush!" />
-    <meta name="author" content="DONGNGO" />
+    <meta name="author" content="joroxx" />
     <link
         rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
@@ -41,7 +41,7 @@
         <div class="content">
             <div class="music-control">
                 <audio controls autoplay loop class="music">
-                    <source src="./assets/musics/V1.wav" type="audio/wav" />
+                    <source src="song.mp3" type="audio/mp3" />
                 </audio>
             </div>
             <div class="answer-question">
@@ -77,6 +77,16 @@
     <script src="./assets/js/RequestAnimationFrame.js"></script>
     <script src="./assets/js/heartParticle.js"></script>
     <script src="./assets/js/main.js"></script>
+    <script>
+        document.querySelectorAll('.btn--yes, .btn--no').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                var audio = document.querySelector('.music');
+                if (audio) {
+                    audio.play();
+                }
+            });
+        });
+    </script>
 
 </body>
 </html>
