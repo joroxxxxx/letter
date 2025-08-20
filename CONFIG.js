@@ -1,10 +1,19 @@
 const CONFIGDATA = {
-  titleHeader: "Chào cậu, tớ có điều muốn nói. </br> Làm người yêu tớ nhé!",
+  titleHeader: "Hello, I have something to say. </br> love ko nimo dili?",
   descriptionHeader:
-    "Hãy trả lời một cách thật lòng nhé. Nếu cậu im lặng và rời đi thì tức là cậu đã ĐỒNG Ý.",
-  buttonYes: "Tớ đồng ý",
-  buttonNo: "Không đồng ý",
-  titleModar: "Cảm ơn cậu.",
-  descriptionModar:
-    "Cảm ơn cậu đã cho tớ một cơ hội để tớ có thể ở bên cạnh, che chở và bảo vệ cậu. </br> Tớ biết tớ không được đẹp trai, cũng chẳng lắm tài nhưng tớ có một trái tim chân thành. Cậu chính là cả thế giới của tớ. </br> Tối nay tớ sẽ đến đón cậu. Cậu mặc thật đẹp vào nhé! Sẽ có một bất ngờ dành cho cậu.</br> Love you <3",
+    "Please answer truthfully. If you stay silent and leave, it means you AGREE.",
+  buttonYes: "I agree",
+  buttonNo: "I don't agree",
+  titleModar: "Thank you.",
+  descriptionModar: `
+"To my dearest Kyla,"
+
+
+Before you, my life was a world of black and white, a routine I navigated without truly seeing the beauty in it. Then, you came in and filled every corner with a color I never knew was missing—a brilliant, vibrant violet that paints my sky. My world is so much more beautiful, so much more alive, and so much more meaningful because of you.
+
+I want you to know that this feeling is a promise. No matter what you're going through, whether you feel low, or face challenges, or are struggling with doubt, I will be right here. I'm not going anywhere, and you can always count on my support to be your strength when you need it most. We will face everything together, and I will be the person you can always lean on.
+
+My entire world revolves around you. You've given me a sense of purpose and a future I'm genuinely excited about. I promise to be by your side, always, for all of our days.
+
+`
 };
